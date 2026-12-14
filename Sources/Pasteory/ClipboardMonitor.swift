@@ -116,13 +116,16 @@ final class ClipboardMonitor {
         var capturedItems = [CapturedItem]()
         for (index, item) in pasteboardItems.enumerated() {
             var representations = [CapturedRepresentation]()
-            var oversized = false
-            for type in item.types where !policy.excludedPasteboardTypes.contains(type.rawValue) {
+            for type in item.types where !policy.excludedPasteboardTypes.contains(type.rawValue)
+                && !policy.ignoredRepresentationTypes.contains(type.rawValue) {
                 guard let data = item.data(forType: type) else { continue }
-                if data.count > policy.maximumItemBytes { oversized = true; break }
+                // Pasteboards often carry several alternatives for the same copy.
+                // Skip only a representation that exceeds the capture budget so a
+                // huge companion format (for example WebKit's web archive) does not
+                // discard the small text/HTML representations alongside it.
+                if data.count > policy.maximumItemBytes { continue }
                 representations.append(CapturedRepresentation(uti: type.rawValue, data: data))
             }
-            if oversized { return }
             if !representations.isEmpty { capturedItems.append(CapturedItem(order: index, representations: representations)) }
         }
         guard !capturedItems.isEmpty else { return }
