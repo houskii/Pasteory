@@ -6,24 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/houskii/Pasteory/releases</link>
     <language>en</language>
     <item>
-      <title>Pasteory 0.1.57</title>
-      <link>https://github.com/houskii/Pasteory/releases/tag/v0.1.57</link>
-      <pubDate>Wed, 18 Nov 2026 04:12:56 +0000</pubDate>
-      <description sparkle:descriptionFormat="plain-text"># Pasteory 0.1.57 Beta
+      <title>Pasteory 0.1.58</title>
+      <link>https://github.com/houskii/Pasteory/releases/tag/v0.1.58</link>
+      <pubDate>Mon, 14 Dec 2026 13:23:42 +0000</pubDate>
+      <description sparkle:descriptionFormat="plain-text"># Pasteory 0.1.58 Beta
 
-- 图片来源图标加上主题色描边。快捷面板的图片卡片缩小缩略图和留白，识别文字最多显示三行。
-- HTML 与图片等混合剪贴板使用同一套图片卡片布局，保留项目数，图片规格和 OCR 与时间戳分行对齐。
-- 已有 Story 的格式更新和定期更新都在设备空闲后开始。打开 Story 会显示保存的回顾。
-- Agent 按整个请求的大小计算输入预算，自动略过较早的对话轮次。原资料、工具结果和已保存的任务进度可继续读取。
+- 修复在 DSH 等 WKWebView 应用里手动选中文字复制时，内容没有写入剪贴板记录的问题。WebKit 附带的 web archive 不再导致整次复制被丢弃。
+- WebKit 生成的全页 web archive 无论大小都不再写入剪贴板历史，避免把页面脚本和样式等无关资源一起存进记录；其他格式超过大小上限时也只跳过该格式，保留同一条复制里的文本、HTML 和富文本。
 
 适用于 Apple Silicon，macOS 14 及以上。沿用现有的应用签名身份和 Sparkle 更新密钥。
 
 安装包使用本机生成的 Pasteory Local Build 证书签名，未经过 Apple 公证。</description>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/houskii/Pasteory/releases/download/v0.1.57/Pasteory-0.1.57-arm64.dmg" length="11491505" type="application/octet-stream" sparkle:version="62" sparkle:shortVersionString="0.1.57" sparkle:edSignature="B1RAIvUvrVIDEchmIR51a5JYtKvoQR55WcWl9aayPHwOp5Bs3UHhLOZPKYnC3yXrdQXMKj0GfbDQiHAOrWWpCQ==" sparkle:os="macos"></enclosure>
+      <enclosure url="https://github.com/houskii/Pasteory/releases/download/v0.1.58/Pasteory-0.1.58-arm64.dmg" length="11492663" type="application/octet-stream" sparkle:version="63" sparkle:shortVersionString="0.1.58" sparkle:edSignature="Oqzpu05f4Du7u0mh+0IgTEYlz5UEetVwi8n4NmHqaIHB9tS2Av2AhQTAU0il7r2br8XCYblFY9tVuf+myGnIDA==" sparkle:os="macos"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: gJKnJByg25llDciE6Is6VK9qJU97XoftIe+vDGCWmYc2/pTojAqkJ5w9vgvZONcbC0Ip7AG2fq5RpmRH8KLRAQ==
-length: 2001
+edSignature: VKVRjnb97RPHenX6fgtOL5C0LgOv9bEtOwNI8w1M171UmSxrec+ZS8tY3ABVEJ0DtIN9ojoIDBXsPY4Z45o+Bw==
+length: 1900
 -->
